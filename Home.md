@@ -36,10 +36,10 @@ For instance, the picture of the [SUD main page](https://surfacesyntacticud.gith
 ```
 
 :warning::warning: The columns must be separated with a tabulation symbol (`TAB`) and not by spaces.
-Unfortunately, several browsers will silently convert the `TAB` entered from the keyboard into spaces.
+Unfortunately, several browsers silently convert the `TAB` entered from the keyboard into spaces.
 To avoid this problem, you can use copy/paste from existing data with real tabulations (for instance, to add a token, you can copy/paste a existing line and then edit the columns)
 
-Note that you can copy/paste the `CoNLL` code of an example found on [Grew-match](http://match.grew.fr) (button `CoNLL` above the sentence) or from [ArboratorGrew](https://arborator.github.io/) through `Get CoNLL-U of this tree` in a menu above the graph picture.
+Note that you can also copy/paste the `CoNLL` code of an example found on [Grew-match](http://match.grew.fr) (button `CoNLL` above the sentence) or from [ArboratorGrew](https://arborator.github.io/) through `Get CoNLL-U of this tree` in a menu above the graph picture.
 
 ## Direct links to existing guidelines pages
 
