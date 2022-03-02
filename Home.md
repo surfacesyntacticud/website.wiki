@@ -1,7 +1,7 @@
 # How to contribute to the SUD guidelines
 
 The SUD guidelines (available at https://surfacesyntacticud.github.io/guidelines/u/) are automatically built from the files of the [guidelines](https://github.com/surfacesyntacticud/guidelines) repository.
-If you want to contribute to it, please mail your github login to Bruno.Guillaume@loria.fr to be added to the members of the project.
+If you want to contribute to it, please mail your GitHub login to Bruno.Guillaume@loria.fr to be added to the members of the project.
 
 This page describes how to modify pages using the online GitHub interface, suitable for small updates. For more complex contribution, see [how to install a local instance](Hugo).
 
@@ -9,7 +9,7 @@ This page describes how to modify pages using the online GitHub interface, suita
 
 Once you are logged and you have the writing rights, you can edit a page directly form the GitHub interface.
 
- 1. Go to the page you want to modify (for example the [main French page](https://github.com/surfacesyntacticud/guidelines/blob/master/content/guidelines/fr/_index.md) or [here](#direct-links-to-existing-guidelines-pages) for more links).
+ 1. Go to the page you want to modify (for example the [main French page](https://github.com/surfacesyntacticud/guidelines/blob/master/content/guidelines/fr/_index.md) or [here](#direct_links_to_existing_guidelines_pages) for more links). You can also use the button `Edit the page` from the SUD website to be redirected to the GitHub interface.
  
  2. Click on the pen icon "Edit this file". You can then edit the text directly in the page. When you are done, you can click on the button `Commit changes` at the end of the page.
  
