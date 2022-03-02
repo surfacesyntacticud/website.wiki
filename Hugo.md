@@ -2,7 +2,7 @@
 
 If you plan to make significant modifications to the guidelines (adding a new language, adding new pages or many new examples), it is much more easier to have a local installation of the tool producing the final web pages.
 
-For smaller updates and contribution, you can follow the instruction [here](..).
+For smaller updates and contribution, you can follow the instruction [here](../Home).
 
 ## Installation of Hugo
 
