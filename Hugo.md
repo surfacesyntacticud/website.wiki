@@ -2,7 +2,7 @@
 
 If you plan to make significant modifications to the guidelines (adding a new language, adding new pages or many new examples), it is much more easier to have a local installation of the tool producing the final web pages.
 
-For smaller updates and contribution, you can follow the instruction [here](../Home.md)
+For smaller updates and contribution, you can follow the instruction [here](..).
 
 ## Installation of Hugo
 
@@ -31,7 +31,8 @@ The website should be available on http://localhost:1313/ (it may be a different
 
 The source of the pages being a GitHub repository, the modification are done with the usual git workflow (update, stage, commit, push).
 
-All pages of the website are written with the [markdown syntax](https://gohugo.io/content-management/formats/#learn-markdown) and are stored in the `content` folder.
+All pages of the website are written with the [markdown syntax](https://gohugo.io/content-management/formats/#learn-markdown) and are stored in the `content` folder: see [here](./Tree) for the organisation of it.
+
 Other static files (like images), should be put in the `static` folder.
 
 :warning: **Please**: do not change or add files outside of these two folders.
