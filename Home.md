@@ -14,7 +14,7 @@ Once you are logged and you have the writing rights, you can edit a page directl
  2. Click on the pen icon "Edit this file". You can then edit the text directly in the page. When you are done, you can click on the button `Commit changes` at the end of the page.
  
 The syntax used for the page encoding is **Markdown**.
-You can find a quick overview of the syntax in the [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) or more links [here](https://gohugo.io/content-management/formats/#learn-markdown).
+You can find a quick overview of the syntax in the [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) or more links [here](https://gohugo.io/content-management/formats/#learn-markdown).
 
 During the edition, you can switch between the two panes `Edit file` and `Preview`. Note that you will not be able to preview dependency graphs in this mode.
 
